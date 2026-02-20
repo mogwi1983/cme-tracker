@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --coral: #FF6B6B;
+  --mint: #4ECDC4;
+  --sunny: #FFE66D;
+  --lavender: #DDA0DD;
+  --sky: #87CEEB;
+  --berry: #FF8FAB;
+  --teal: #2EC4B6;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+}
+
+.font-display {
+  font-family: 'Fredoka', cursive;
+}
+
+/* Kid-friendly gradient backgrounds */
+.bg-gradient-anneliese {
+  background: linear-gradient(135deg, #FF6B6B 0%, #FF8FAB 50%, #DDA0DD 100%);
+}
+
+.bg-gradient-harrison {
+  background: linear-gradient(135deg, #4ECDC4 0%, #87CEEB 50%, #2EC4B6 100%);
+}
+
+.bg-gradient-adelyn {
+  background: linear-gradient(135deg, #FFE66D 0%, #FF8FAB 50%, #FF6B6B 100%);
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
